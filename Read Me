@@ -1,0 +1,84 @@
+Project 4 — Bank Account System
+
+This project will strengthen:
+
+Encapsulation
+
+Constructor clarity
+
+Method design
+
+Logical validation
+
+Thinking like backend
+
+🎯 Requirements
+
+Create a class:
+
+BankAccount
+Fields (private)
+
+accountHolder (String)
+
+accountNumber (int)
+
+balance (double)
+
+Constructor
+
+Initialize accountHolder
+
+Initialize accountNumber
+
+Set initial balance
+
+Methods
+
+1️⃣ deposit(double amount)
+
+If amount > 0 → add to balance
+
+Else → print "Invalid deposit"
+
+2️⃣ withdraw(double amount)
+
+If amount > balance → print "Insufficient balance"
+
+If amount <= 0 → print "Invalid amount"
+
+Else → deduct from balance
+
+3️⃣ getBalance()
+
+Return balance
+
+4️⃣ displayAccountDetails()
+
+Print holder, number, balance
+
+🧠 Rules
+
+No direct access to balance (must be private)
+
+No negative deposit
+
+No negative withdrawal
+
+No over-withdrawal
+
+No printing inside constructor
+
+🖥 Main.java
+
+In main:
+
+Create one BankAccount object
+
+Deposit money
+
+Withdraw money
+
+Try invalid withdrawal
+
+Print final balance
